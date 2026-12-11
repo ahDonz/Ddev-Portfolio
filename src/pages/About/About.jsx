@@ -5,19 +5,9 @@ import ProfileImg from "../../images/DCS_PROFILE_LINKED.jpg";
 const About = () => {
 
   const skills = {
-    Frontend: ["HTML5", "CSS3", "JavaScript", "React", "Tailwind CSS"],
-    Backend: ["PHP", "Node.js", "Express.js", "REST API"],
-    Database: ["MySQL", "MongoDB"],
-    "Developer Tools": [
-      "Git",
-      "GitHub",
-      "VS Code",
-      "Postman",
-      "XAMPP",
-      "WordPress",
-      "Teams",
-      "Discord",
-    ],
+    Frontend: ["HTML5", "CSS3", "JavaScript", "React", "Tailwind CSS" , "TypeScript"],
+    Backend: ["PHP", "Java", "Node.js", "Express.js", "REST API", "JWT", "MySQL" , "MongoDb", "GraphQL" , "Supabase" ,"PostgreSQL"  ],
+    "Developer Tools": [ "Git", "GitHub", "VS Code", "Postman", "XAMPP", "WordPress", "Teams", "Discord", ],
   };
 
 
@@ -108,33 +98,28 @@ const About = () => {
                 "
               >
 
-                <p>
-                  I enjoy turning ideas into functional, thoughtful, and
-                  reliable digital products. I focus on creating clean
-                  interfaces, responsive experiences, and practical
-                  solutions that work.
-                </p>
+             <p>
+            I enjoy turning ideas into functional and reliable digital products.
+            I focus on creating clean interfaces, responsive experiences, and
+            practical solutions that deliver real value.
+          </p>
 
+          <p>
+            My approach is driven by curiosity and problem-solving. I enjoy
+            understanding how things work, exploring better solutions, and
+            continuously improving the way I build websites and applications.
+          </p>
 
-                <p>
-                  My approach is driven by curiosity. I enjoy understanding
-                  how things work, exploring different solutions, and
-                  continuously improving the way I build websites and
-                  applications.
-                </p>
+          <p>
+            I specialize in frontend development while expanding my skills in
+            backend technologies and full-stack engineering through hands-on
+            projects and real-world experience.
+          </p>
 
-
-                <p>
-                  I work primarily across the frontend while continuing
-                  to expand my skills into backend development and
-                  full-stack engineering.
-                </p>
-
-
-                <p>
-                  I believe good software should feel simple to use,
-                  thoughtful in its details, and reliable behind the scenes.
-                </p>
+          <p>
+            I believe good software should be simple to use, thoughtful in its
+            details, and reliable behind the scenes.
+          </p>
 
               </div>
 
